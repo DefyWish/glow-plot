@@ -1,0 +1,8 @@
+Glow Mono SC Bold 1.1
+Terminus (TTF) Bold 4.49.3 and Chinese glyphs from Fusion Pixel Font 12px Monospaced zh-Hans 2026.11.10. Modified for dual-width CJK typesetting.
+https://files.ax86.net/terminus-ttf/
+https://github.com/TakWolf/fusion-pixel-font/releases/tag/2026.11.10
+Copyright (C) 2020 Dimitar Toshkov Zhekov
+Copyright (C) 2023 Tilman Blumenbach
+Copyright (c) 2022 TakWolf
+Licensed under the SIL Open Font License, Version 1.1. See OFL.txt and LICENSES.
